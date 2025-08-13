@@ -329,7 +329,7 @@ export class DocxSerializerState {
   table(
     node: Node,
     opts: {
-      getCellOptions?: (cell: Node) => ITableCellOptions;
+      getCellOptions?: (cell: Node) => Omit<ITableCellOptions, 'children'>;
       getRowOptions?: (row: Node) => Omit<ITableRowOptions, 'children'>;
       tableOptions?: Omit<ITableOptions, 'rows'>;
     } = {},
